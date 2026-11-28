@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB854",
+  "title": "State fuel taxes; suspension from February 1, 2027 through July 1, 2027, emergency.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Suspension of statewide fuel taxes; emergency. Temporarily suspends the statewide motor fuel tax and the  tax on alternative fuel from February 1, 2027, through July 1, 2027. The bill  contains an emergency clause."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb854"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB854",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB854/text/SB854",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB854",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

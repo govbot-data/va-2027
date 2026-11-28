@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB853",
+  "title": "Misdemeanor; maximum term of confinement, reduces Class 1 from 12 months to 364 days.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Misdemeanor; maximum term of confinement. Reduces from  12 months to 364 days the maximum term of confinement in jail for a Class 1  misdemeanor. The bill contains technical amendments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb853"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Salim",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Salim\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB853",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB853/text/SB853",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-09",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB853",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

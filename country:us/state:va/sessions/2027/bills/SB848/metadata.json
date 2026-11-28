@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB848",
+  "title": "Newport News & Hampton, Cities of; pilot prog. for compensation of private court-appointed counsel.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Pilot program for the compensation of private  court-appointed counsel in the Cities of Newport News and Hampton; hourly rate;  felony fee caps; report; sunset. Creates a two-year  pilot program for the compensation of private court-appointed counsel in the  Cities of Newport News and Hampton. The bill provides guidelines for the pilot  program and requires the Office of the Executive Secretary of the Supreme Court  of Virginia to report on the pilot program on or before December 1, 2028. The  bill provides that the pilot program sunsets on June 30, 2029."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb848"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB848",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB848/text/SB848",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-26",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB848",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

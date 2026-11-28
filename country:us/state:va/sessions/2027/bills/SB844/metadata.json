@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB844",
+  "title": "Licensed clinical psychologists; prescriptive authority, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Licensed clinical psychologists; prescriptive authority;  report. Authorizes licensed clinical psychologists who meet specified  requirements and obtain a license from the Board of Psychology to prescribe certain  medications pursuant to a collaborative practice agreement with a qualified  prescribing provider. The bill establishes education, training, and practice  requirements and limits prescribing for certain patient populations. The bill  requires the Board to adopt implementing regulations by July 1, 2028, and  directs the Joint Commission on Health Care to evaluate the implementation of  such prescriptive authority and report its findings."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb844"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB844",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB844/text/SB844",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB844",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

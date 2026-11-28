@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB859",
+  "title": "Appellate review; preservation of issues, contemporaneous objection, exceptions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Preservation of issues for appellate review;  contemporaneous objection; exceptions. Provides that, in an appeal to the  Court of Appeals or the Supreme Court of Virginia, a party may overcome the absence  of a contemporaneous objection in the trial court (i) upon a showing of good  cause that (a) such party had no opportunity to state the objection or (b) the  grounds for the objection were not available or (ii) to attain the ends of  justice upon showing that (a) a miscarriage of justice has occurred or (b) the  ruling, action, or order violated a requirement or prohibition imposed by  statute or rule and that such violation is material to the judgment, order,  sentence, or award on appeal. The bill provides that the provisions will only  apply to appeals where the notice of appeal is filed on or after July 1, 2027.  The bill contains technical amendments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb859"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB859",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB859/text/SB859",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB859",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

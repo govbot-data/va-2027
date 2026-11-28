@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SR173",
+  "title": "Lucas, L. Louise; seeking expulsion from Senate.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Seeking the expulsion of Senator L. Louise Lucas. Seeks  the expulsion of Senator L. Louise Lucas in accordance with  Article IV, Section 7 of the Constitution of Virginia and the Rules of  the Senate and the process prescribed therein. Such process includes referral  of the matter to the Committee on Privileges and Elections, hearings conducted  by the Committee, and a report of the Committee's  determination including recommendations for disciplinary action. The resolution  calls for the Committee on Privileges and Elections to, among other things,  consider whether violations of the General Assembly Conflicts of Interests Act  occurred."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sr173"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Reeves",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Reeves\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SR173",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SR173/text/SR173",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SR173",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

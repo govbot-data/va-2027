@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB863",
+  "title": "Schools, Childcare & Youth Orgs., volunteers & staff; Virginia Rap Back & criminal history reqmnts.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Employees and volunteers of public and nonpublic schools,  childcare entities, youth athletics, and other providers; certain background  and criminal record checks; enrollment in Virginia Rap Back Service and  criminal history record monitoring; requirements; penalty. Requires each school board, governing board or  administrator of any private elementary or secondary school accredited pursuant  to applicable law, child care provider under the authority of the Board of  Education, community services board or behavioral health authority established pursuant  to applicable law, local board of social services subject to the provisions of applicable  law, or health care provider, certified nursing facility, nursing home, adult day  center, assisted living facility, child-placing agency, or other qualified entity  or provider, as those terms are defined by applicable law, that (i) employs or  permits persons to serve as volunteers and (ii) requires a fingerprint-based  criminal background check as a condition of such employment or volunteer  service to enroll individuals it employs or permits to serve as volunteers in  the Virginia Rap Back Service established pursuant to applicable law.   The bill also establishes requirements for the employment or  authorization to work on a volunteer basis as a non-interscholastic athletics  coach, as that term is defined by the bill, by each non-interscholastic youth  sports or athletics organization, including requiring all applicants for  employment or authorization to work on a volunteer  basis as a non-interscholastic athletics coach to undergo certain criminal  history records checks in accordance with applicable law.  Finally, the bill directs any entity required to enroll individuals  in the Virginia Rap Back Service in accordance with the provisions of the bill to  ensure that each individual employed or authorized to serve as a volunteer by such  entity prior to the effective date of the bill and who maintains continuous employment  or authorization to serve as a volunteer after the effective date of the bill, is  enrolled in the Virginia Rap Back Service in accordance with the provisions of the  bill by no later than July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb863"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Perry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Perry\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB863",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB863/text/SB863",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB863",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

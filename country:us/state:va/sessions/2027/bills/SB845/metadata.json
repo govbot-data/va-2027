@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB845",
+  "title": "Pregnant & postpartum inmates; reporting requirements of state, regional, & local correctional fac.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Reporting requirements of state, regional, and local  correctional facilities; pregnant and postpartum inmates. Requires  additional data on pregnant and postpartum prisoners to be collected and reported,  including (i) the method of pregnancy identification for each pregnant  prisoner; (ii) the gestational age at the time of pregnancy identification for  each pregnant prisoner; (iii) each pregnant prisoner's access to prenatal care  and the total number of prenatal care encounters for each pregnant prisoner;  (iv) any pregnancy-related complaints and the nature of such complaints; (v)  the amount of time elapsed between any pregnancy-related complaint and any  clinical evaluation in response to such complaint; (vi) the treatment provided  or recommended in response to any pregnancy-related complaint; (vii) any  instance in which no clinical action was taken in response to any  pregnancy-related complaint; (viii) labor and delivery conditions; (ix)  pregnancy outcome and any associated complications; and (x) postpartum care and  follow-up during custody for each applicable prisoner.  The bill also provides that any such data collected shall not  be used for criminal investigations, prosecution, immigration enforcement, or  disciplinary action related to pregnancy outcomes. Further, the bill exempts  such data from disclosure under the Virginia Freedom of Information Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb845"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB845",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB845/text/SB845",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-26",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB845",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
