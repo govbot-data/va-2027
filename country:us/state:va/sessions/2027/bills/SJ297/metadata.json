@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SJ297",
+  "title": "Celebrating the life of Charles Gregory Hackworth.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Celebrating the life  of Charles Gregory Hackworth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sj297"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SJ297",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SJ297/text/SJ297",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-25",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SJ297",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
