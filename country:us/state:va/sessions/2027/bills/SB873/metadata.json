@@ -59,5 +59,10 @@
     "classification": "state",
     "division_id": "ocd-division/country:us/state:va"
   },
-  "_processing": {}
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-03T03:34:03.897643Z"
+    }
+  }
 }
