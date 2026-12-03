@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB870",
+  "title": "Virginia Rap Back Service; criminal history record monitoring; public elementary/secondary schools.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Rap Back Service; criminal history record  monitoring; public elementary and secondary schools. Requires any public elementary or secondary school that (i) employs persons  or permits persons to serve as volunteers and (ii) requires a fingerprint-based  criminal background check as a condition of such employment or volunteer  service to enroll  individuals in the Virginia Rap Back Service. Under current law, only certain  governmental entities can enroll individuals in the Virginia Rap Back Service  and such enrollment is elective."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb870"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Pekarsky",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Pekarsky\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB870",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB870/text/SB870",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB870",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

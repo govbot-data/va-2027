@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB874",
+  "title": "Court Date Reminder Program established; work group; report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Court Date Reminder Program established; work group;  report. Establishes a Court Date Reminder Program, to be developed or  procured by the Executive Secretary of the Supreme Court of Virginia, for the  purpose of reminding criminal defendants to appear at each of their scheduled  court appearances. The bill directs the Program to send a text message  notification to any defendant with a criminal case in general district court or  circuit court for whom the court has a telephone number prior to any scheduled  hearing that requires his appearance and allows a defendant to opt out of  participating in the Program. The Program has a delayed effective date of July  1, 2028.  The bill also directs the Executive Secretary of the Supreme  Court to convene a Court Date Reminder Program work group to advise on the  implementation and expansion of the Program and submit a report of its findings  and recommendations to the Supreme Court of Virginia and the Chairs of the  House and Senate Committees for Courts of Justice by December 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb874"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB874",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB874/text/SB874",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-02",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB874",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

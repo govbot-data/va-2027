@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB866",
+  "title": "License plates, stolen; requires Department of Motor Vehicles to cancel or invalidate, and replace.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Stolen license plates. Requires the Department of Motor  Vehicles, when notified that a license plate has been stolen, to cancel or  invalidate such license plate and issue replacement license plates. The bill requires  the Department to include a notice that such license plate has been reported  stolen in its database and in any data released to third parties. The bill  expands existing requirements for notifying the Department of lost or mutilated  license plates, decals, registration cards, or certificates of title to stolen  license plates, decals, registration cards, or certificates of title."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb866"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Diggs",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Diggs\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB866",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB866/text/SB866",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB866",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

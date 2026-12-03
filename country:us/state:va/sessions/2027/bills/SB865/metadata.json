@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB865",
+  "title": "Firearms; carrying in certain locations, exemption for off-duty or retired law-enforcement officers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Carrying a firearm in certain locations; exemption for  off-duty or retired law-enforcement officers. Permits off-duty and retired  law-enforcement officers, defined in relevant law, to carry a firearm within a hospital  that provides mental health services or developmental services, within Capitol  Square and the surrounding area, into a building owned or leased by the  Commonwealth, or into any office where employees of the Commonwealth are  regularly present and performing their official duties."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb865"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB865",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB865/text/SB865",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-25",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB865",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

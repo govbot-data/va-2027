@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1536",
+  "title": "Providers licensed by the Department of Behavioral Health and Developmental Services; group homes and residential facilities; electronic monitoring in resident rooms.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Providers licensed by the Department of Behavioral Health  and Developmental Services; group homes and residential facilities; electronic  monitoring in resident rooms. Permits residents of group homes and  residential facilities to have electronic monitoring devices placed in their  rooms. The bill defines 'electronic monitoring' as the use of a  surveillance device with a fixed position video camera or audio recording  device, or combination thereof, that is installed in a resident's room and  broadcasts or records activities or sounds occurring within the confines of the  room. The bill contains several provisions establishing the requirements for  the placement and utilization of any such electronic monitoring device in any  resident's room, including requirements relating to ensuring that residents or  their legal representatives and residents' roommates or their legal  representatives consent to the placement and utilization of electronic  monitoring devices in their rooms. The bill directs the State Board of  Behavioral Health and Developmental Services to promulgate regulations  consistent with the bill, and the provisions of the bill become effective when  such regulations become effective."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1536"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "R. Lee Ware",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"R. Lee Ware\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1536",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1536/text/HB1536",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-27",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1536",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

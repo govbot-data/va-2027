@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB869",
+  "title": "Standards of Quality, specialized student support & nurse staffing requirements & ratios, waivers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Standards of Quality; specialized student support position  staffing requirements; licensed school nurses required; staffing ratios;  waivers. Changes the requirements relating to the  staffing ratios of specialized student support positions each school board is  required to provide in accordance with the Standards of Quality by requiring  each school board to provide at least (i) three specialized student support  positions, consisting of one licensed school nurse per school building and at  least two additional specialized student support positions,  as described in the bill, per 1,000 students or (ii) if such school  board has received a waiver from the licensed school nurse staffing requirement  from the Board of Education, three specialized student support positions per  1,000 students. Current law requires each school board to provide at least  three specialized student support positions per 1,000 students but does not  require any of those positions to be a licensed school nurse. The bill  clarifies that any such specialized student support positions, including  licensed school nurses, may be employed by the school board, provided through  contracted services, or employed by a local health department or a local  government pursuant to an agreement between the local health department or the  local government and the school board.  The bill permits any school board to request from the Board a  waiver of such licensed school nurse staffing requirement for the applicable  biennium, in accordance with the procedures and in such format as prescribed by  the Board, and provides that the Board shall grant any such waiver (a) upon  determining that the school board has satisfactorily demonstrated a good faith  effort to provide the licensed school nurse positions in accordance with the  requirement but was unable to do so within a reasonable time period or (b) for  other good cause, as determined by the Board on a case-by-case basis. The bill directs  the Board to develop and make available to each school board, by no later than  July 1, 2028, procedures for school boards to request a waiver from the  licensed school nurse staffing requirements, in accordance with the provisions of  the bill. The bill also requires each school board of any school division in  which one or more school buildings has an average daily membership of at least  1,300 students to strive to provide nursing services consistent with a ratio of  at least one licensed school nurse per 325 students.   The provisions of the bill establishing the school nurse  staffing requirements, including the waiver process, have a delayed effective  date of July 1, 2028. The provisions of the bill are contingent on the  inclusion of funding effectuating the purposes of the bill in a general  appropriation act passed in 2027 by the General Assembly that becomes law. This  bill is a recommendation of the School Health Services Committee."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb869"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB869",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB869/text/SB869",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB869",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
