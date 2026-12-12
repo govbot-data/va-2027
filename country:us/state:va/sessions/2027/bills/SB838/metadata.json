@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB838",
+  "title": "Surveillance pricing practices; consumer transactions, civil penalties.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Surveillance pricing practices; civil penalties.  Prohibits an entity or a service provider, as those terms  are defined in the bill, from using certain  surveillance pricing practices, defined in the bill, in connection with a  consumer transaction. The bill provides that the Office of the Attorney General  shall enforce the provisions of the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb838"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Perry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Perry\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB838",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB838/text/SB838",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-02",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB838",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:47:18.043511Z"
+    }
+  }
+}

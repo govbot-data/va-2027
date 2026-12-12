@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB839",
+  "title": "Local governing bodies; member nondisclosure agreements prohibited.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Members of local governing bodies; nondisclosure agreements  prohibited. Prohibits members of local governing bodies from signing or executing a  nondisclosure agreement that prohibits them from discussing matters of public concern  related to the performance of their official duties. The bill provides that any  such agreement is against public policy, void, and unenforceable. The bill  exempts any such member from the prohibition if such nondisclosure agreement is  necessary to prevent disclosure of (i) factual circumstances relating to the  member's performance of official duties that reasonably implicate privacy  interests held by the member, if the member elects to restrict such disclosure;  (ii) matters required by law to be kept confidential; or (iii) information  related to active civil or criminal investigations. Finally, the bill exempts from its provisions any contracts, covenants, or  agreements entered into or renewed prior to July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb839"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB839",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB839/text/SB839",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB839",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:38:31.762084Z"
+    }
+  }
+}

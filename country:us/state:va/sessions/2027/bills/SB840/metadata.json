@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB840",
+  "title": "Corrections, Director of the Department of; placement of inmates, Red Onion State Prison.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Director of the Department of Corrections; placement of  inmates; Red Onion State Prison. Directs the  Director of the Department of Corrections to continue accepting and reviewing  applications for the confinement of inmates from a state  that is a party to the Interstate Corrections Compact entered into  pursuant to relevant law but prohibits any placement of any such inmate at the  Red Onion State Prison until such time as the General Assembly reauthorizes  such placement by an act of assembly. The bill also  requires the Director to allow for any inmate who is (i) a citizen of the  Commonwealth and (ii) incarcerated in any state that is a  party to the Interstate Corrections Compact to be placed in a Department  facility."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb840"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB840",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB840/text/SB840",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB840",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:52:48.097728Z"
+    }
+  }
+}

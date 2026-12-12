@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB852",
+  "title": "Virginia Clean Energy & Community Flood Preparedness Act; repeal, electric utility customer credit.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Clean Energy and Community  Flood Preparedness Act; repeal; electric utility customer credit. Directs  the Department of Environmental Quality to suspend the Commonwealth's  participation in the Regional Greenhouse Gas Initiative (RGGI). The bill  requires the Commonwealth to remit all revenue collected pursuant to a  market-based trading program consistent with RGGI to each electric utility that  has a rate adjustment clause approved or pending approval for recovery of the  costs of emissions allowances or that has otherwise increased customer bills to  recover such costs. The bill directs each such utility to subsequently  distribute such funds as a credit to its customers in the Commonwealth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb852"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB852",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB852/text/SB852",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-09",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB852",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:51:11.503811Z"
+    }
+  }
+}

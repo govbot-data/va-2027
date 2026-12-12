@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1532",
+  "title": "Virginia Law Officers' Retirement System; emergency dispatchers.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Law Officers' Retirement System; emergency  dispatchers. Extends membership in the Virginia Law Officers' Retirement  System (VaLORS) to emergency dispatchers who are employed by the Department of  State Police, Capitol Police, and agencies whose law-enforcement officers are  eligible for membership in VaLORS. The bill has a delayed effective date of  July 1, 2028, and provides that such membership applies only to service earned  on or after July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1532"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Mike A. Cherry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mike A. Cherry\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1532",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1532/text/HB1532",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-09-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1532",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:40:02.072850Z"
+    }
+  }
+}

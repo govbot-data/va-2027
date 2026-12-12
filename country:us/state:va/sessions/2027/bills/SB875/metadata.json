@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB875",
+  "title": "Department of Housing and Community Development; pilot program to provide loan origination and servicing activities to localities for the purchase of publicly supported housing; report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Housing and Community Development; pilot program to provide loan  origination and servicing activities to localities for the purchase of  publicly supported housing; report. Directs the Department of Housing and Community  Development (the Department), in collaboration with the Virginia Housing  Development Authority, to create a three-year pilot program  to provide loan origination and servicing activities for the purchase of  publicly supported housing. The bill directs the Department to submit a report  on its findings and recommendations on the program  to the General Assembly by November 1 of each year of the pilot program."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb875"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB875",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB875/text/SB875",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB875",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-11T21:31:50.282961Z"
+    }
+  }
+}

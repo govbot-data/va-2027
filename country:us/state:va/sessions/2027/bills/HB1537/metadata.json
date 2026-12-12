@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1537",
+  "title": "Kratom; distributing, possessing with intent to distribute Va. Consumer Protection Act; penalties.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Manufacturing, selling, giving, distributing, or possessing  with intent to manufacture, sell, give, or distribute  kratom; Virginia Consumer Protection Act; penalties. Provides that any person  who knowingly manufactures, sells, gives, distributes, or possesses with the  intent to manufacture, sell, give, or distribute kratom, when intended for  human consumption, is guilty of a Class 1 misdemeanor. The bill defines kratom  as any part of the leaf of the plant Mitragyna speciosa  or any extract thereof.  The bill also amends the existing provisions related to kratom  in the Virginia Consumer Protection Act to prohibit selling or offering for  sale any kratom product intended for human consumption.  Under current law, the Act prohibits selling or offering for sale certain enumerated kratom products."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1537"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Hillary Pugh Kent",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hillary Pugh Kent\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1537",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1537/text/HB1537",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-04",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1537",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-05T13:02:27.840140Z"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB876",
+  "title": "Transit safety; railroad corporations; inspections by labor representatives; work group; report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Transit safety; railroad corporations; inspections by labor  representatives; work group; report. Requires a railroad company to permit  a labor representative who has been designated by a labor organization as an  inspector with relevant knowledge of and experience with railroad hazards to  enter the railroad company's property upon reasonable notice of at least two  days to inspect for safety hazards or violations of state or federal laws or regulations. The bill also requires the  Department of Rail and Public Transportation, in consultation with the  Washington Metropolitan Area Transit Authority, the Virginia Passenger Rail  Authority, and relevant labor representatives, to  convene a work group of relevant stakeholders to create a transit rider code of  conduct and implement a comprehensive internal safety program to strengthen  protections for public transit operators and riders through clear safety  protocols, strengthened safety policies, and improved risk mitigation measures.  The bill requires the work group to submit an executive  summary and report of its findings and recommendations no later than the first  day of the 2028 Regular Session and to continue to monitor the effectiveness of the proposed transit rider code of conduct and  comprehensive internal safety program and recommend ongoing improvements  at least annually until July 1, 2033."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb876"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Carroll Foy",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carroll Foy\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB876",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB876/text/SB876",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB876",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-11T21:31:48.203374Z"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB841",
+  "title": "Data centers; public hearing and notice requirements.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Data centers; public hearing and notice requirements.  Provides additional requirements for local land use decisions regarding zoning  changes for data center development. The bill  requires, in addition to existing requirements for public advertisements, that  the published advertisement providing notice for a public hearing regarding any  proposed amendment to a zoning ordinance or application for a special exception  for a change in use to permit the by-right development of a data center contain  (i) the applicant or developer's name; (ii) the anticipated owner or end user  of the development, if known; (iii) the street address, tax map parcel numbers  of the parcel or parcels, or a description of the boundaries of the area  subject to the changes and a link to a map of the subject area; (iv) the  approximate acreage subject to the action; and (v) the expected utility  infrastructure to be constructed in connection with the development, including  electric, sewer, stormwater, and fuel lines, if known. The bill also requires  the local governing body, before approving and adopting any zoning ordinance or  amendment, and the board of zoning appeals, before authorizing a special  exception or variance, to hold at least two public hearings whenever the  subject of a land use decision is a data center development. Under current law,  the local governing body and the board of zoning appeals are only required to  hold one public hearing."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb841"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB841",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB841/text/SB841",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-08",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB841",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:38:01.972289Z"
+    }
+  }
+}

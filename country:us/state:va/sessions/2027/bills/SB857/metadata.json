@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB857",
+  "title": "Public education; enrollment of certain children placed in foster care, assessment reqs., guidance.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Public education; enrollment of certain children placed in  foster care; assessment requirements; guidance. Provides that if a child  placed in foster care transfers from one school division to another, the  receiving school division is required to obtain the child's academic records  from the sending school division and, within 15 working days of receipt, review  such academic records to evaluate whether additional educational assessment is  necessary for the child to make appropriate academic progress in the context of  the child's circumstances. The bill requires any additional educational  assessment determined necessary by the receiving school division upon review of  such child's academic records to be completed within 60 days of such  determination. The bill also directs the Department of Social Services, in  coordination with the Department of Education, to develop and make available  policy guidance on the provisions of the bill by January 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb857"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB857",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB857/text/SB857",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-12",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB857",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:32:53.757493Z"
+    }
+  }
+}

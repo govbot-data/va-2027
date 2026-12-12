@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1534",
+  "title": "School service providers; deletion of student and family personal information.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "School service providers; deletion of student and family  personal information. Requires, unless otherwise  required by state or federal law or regulation, each school service provider,  defined in the bill as a provider, pursuant to a contract with a school  division or a private elementary or secondary school  in the Commonwealth, of software or a website,  mobile application, or online service that (i) is designed and marketed  primarily for use in elementary or secondary schools; (ii) is used (a) at the  direction of teachers or other employees at elementary or secondary schools or  (b) by any school-affiliated entity; and (iii) collects and maintains, uses, or  shares student personal information or family personal information, to delete all student personal information and family personal  information within six months of the termination of the contract between the  school service provider and the school or school division and to delete all  relevant student personal information and family personal information within  six months of a student's graduation from high school."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1534"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Timothy P. Griffin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Timothy P. Griffin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1534",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1534/text/HB1534",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-16",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1534",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:37:26.467154Z"
+    }
+  }
+}

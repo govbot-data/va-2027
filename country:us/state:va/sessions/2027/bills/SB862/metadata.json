@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB862",
+  "title": "Electric utilities; construction of certain transmission lines, grid-enhancing technologies.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; construction of certain transmission  lines; grid-enhancing technologies. Provides that any application for the  construction of an electrical transmission line of 138 kilovolts or more shall  include an explanation of why the need for such line cannot instead be met  through the use of grid-enhancing technologies, as defined in existing law,  within existing electrical transmission corridors or routes."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb862"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Perry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Perry\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB862",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB862/text/SB862",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB862",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:48:45.798535Z"
+    }
+  }
+}

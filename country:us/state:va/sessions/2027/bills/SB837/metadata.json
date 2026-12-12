@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB837",
+  "title": "Individuals with developmental or intellectual disabilities; admissibility of statements in cases.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Admissibility of statements by individuals with  developmental or intellectual disabilities in certain cases. Prohibits  admission of any evidence from an individual with developmental disabilities or  intellectual disabilities, as defined in relevant law, in certain criminal  prosecutions unless the court finds by a preponderance of the evidence that  such individual's decision to speak to law enforcement did not have a direct  and substantial relationship to such individual's disability. The bill requires  notice be given to the attorney for the Commonwealth if a defendant intends to  introduce expert testimony regarding his disability. The bill prohibits any  statements made by a defendant during an examination by an expert witness from  being used against him except for impeachment or perjury."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb837"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB837",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB837/text/SB837",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-09-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB837",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:34:27.550019Z"
+    }
+  }
+}

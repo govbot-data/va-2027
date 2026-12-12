@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HJ318",
+  "title": "Rett Syndrome Awareness Month.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Rett Syndrome Awareness Month. Designates October, in  2027 and in each succeeding year, as Rett Syndrome Awareness Month in Virginia."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hj318"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Mehta",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mehta\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HJ318",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HJ318/text/HJ318",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-04",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HJ318",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-08T16:01:54.068152Z"
+    }
+  }
+}

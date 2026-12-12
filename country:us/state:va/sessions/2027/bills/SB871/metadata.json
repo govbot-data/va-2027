@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB871",
+  "title": "Electric utilities; repeals renewable energy portfolio standard program requirements.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; renewable energy portfolio standard  program. Repeals provisions (i) requiring Dominion Energy and Appalachian  Power to participate in a renewable energy portfolio standard program that requires  each such utility to procure and retire renewable energy certificates; (ii)  permitting the recovery of certain costs associated with compliance with such  program; and (iii) requiring Dominion Energy and Appalachian Power to petition the  State Corporation Commission for necessary approvals to construct, acquire, or enter  into agreements to purchase specified amounts of zero-carbon electricity generating  capacity and energy storage resources by certain dates. The bill removes information  related to compliance with the renewable energy portfolio standard program from  the required contents of such utilities' integrated resource plans. The bill also  contains technical amendments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb871"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB871",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB871/text/SB871",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB871",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-03T03:33:48.714360Z"
+    }
+  }
+}

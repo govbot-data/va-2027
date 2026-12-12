@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB868",
+  "title": "Evidence; lighted vehicle headlights, lawful stop by law-enforcement officer, admissibility.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Lighted vehicle headlights; lawful stop by law-enforcement  officer. Clarifies that any evidence discovered or obtained following the  lawful stop by a law-enforcement officer of a vehicle displaying no lighted headlights  may be offered as evidence in any trial, hearing, or other proceeding if such  evidence is otherwise admissible."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb868"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Diggs",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Diggs\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB868",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB868/text/SB868",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB868",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-12-03T03:34:01.397224Z"
+    }
+  }
+}

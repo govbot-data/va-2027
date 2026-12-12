@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB850",
+  "title": "Data centers, large; moratorium, approval requirements, utility independent classifications, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Large data centers; moratorium; approval requirements;  prevailing wage required; public utility independent classifications; community  investment program; report. Places a one-year moratorium on the issuance of  permits by the Department of Environmental Quality for large data centers, as  defined in the bill. The bill prohibits the Department from issuing approvals  for a large data center unless the large data center complies with specified  conditions including conducting public hearings and implementing and funding a  community investment program. The bill provides that a worker employed in the  performance of construction undertaken in connection with a data center  project, as defined in the bill, shall receive the prevailing wage rate, as  determined by the Commissioner of Labor and Industry, for such work. The bill  also directs the State Corporation Commission to require each water, gas, or  electric utility under its jurisdiction to establish and file an independent  classification of service for customers that are large data centers by July 1,  2031.  The bill directs the Department of Environmental Quality to  (i) prepare an environmental impact report on data center development in the  Commonwealth by January 1, 2029, and (ii) commence a proceeding to establish a  community investment program through which large data centers may comply with  the bill's provisions. The bill also directs the Department of Energy to  determine reasonable energy consumption efficiency goals for the design and  operation of large data centers. Finally, the bill prohibits a locality from granting  final approval on or after July 1, 2027, of any application for a rezoning, special  exception, special use permit, site plan, or plan of development for the siting  of a data center, as defined in existing law, until July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb850"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB850",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB850/text/SB850",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-02",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB850",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:51:37.533937Z"
+    }
+  }
+}

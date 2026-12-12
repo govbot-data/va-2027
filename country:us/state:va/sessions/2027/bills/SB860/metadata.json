@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB860",
+  "title": "Virtual currency; fraud investigations and recovery.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virtual currency fraud investigations and recovery.  Creates a process to recover virtual currency, defined in the bill, in  connection with a violation of certain criminal offenses."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb860"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Perry",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Perry\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB860",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB860/text/SB860",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-18",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB860",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:52:39.198005Z"
+    }
+  }
+}

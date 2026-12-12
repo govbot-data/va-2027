@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB856",
+  "title": "Electric utilities; renewable energy portfolio standard, zero-carbon electric nuclear facilities.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; renewable energy portfolio standard  eligible sources; zero-carbon electricity generating nuclear facilities.  Provides that, for the purposes of the renewable energy portfolio standard  program, eligible sources include zero-carbon electricity generating nuclear  facilities located in the Commonwealth. The bill also  contains technical amendments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb856"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "DeSteph",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"DeSteph\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB856",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB856/text/SB856",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-11-10",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB856",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:43:54.695924Z"
+    }
+  }
+}

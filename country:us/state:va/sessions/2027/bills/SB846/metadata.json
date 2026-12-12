@@ -1,0 +1,68 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB846",
+  "title": "Hampton University; recognition and restoration of status as a land-grant university, report.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Educational and cultural institutions;  recognition and restoration of status of Hampton University as a  land-grant university; requirements; task force  established; report. Recognizes and restores the  status of Hampton University as an 1862 and 1890 land-grant university of the  Commonwealth, in accordance with the provisions of applicable federal law, and  enumerates the funding and programs Hampton University shall be eligible for as  a land-grant university. The bill also provides for  the establishment, upon federal recognition of Hampton  University as an institution eligible to receive federal funding and  participate in federal and state programs established under applicable law  relating to land-grant universities, of an evaluation task force by the  Senate Committee on Finance and Appropriations and the House Committee on for  the purpose of evaluating the feasibility of recognizing  Hampton University as a land-grant university of the Commonwealth in  accordance with the provisions of the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb846"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB846",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB846/text/SB846",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-10-26",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB846",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {
+    "text_extraction_unavailable": {
+      "reason": "placeholder_only",
+      "checked_at": "2026-11-28T06:34:06.441746Z"
+    }
+  }
+}
