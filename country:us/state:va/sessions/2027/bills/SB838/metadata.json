@@ -62,7 +62,8 @@
   "_processing": {
     "text_extraction_unavailable": {
       "reason": "placeholder_only",
-      "checked_at": "2026-11-28T06:47:18.043511Z"
+      "checked_at": "2026-12-13T19:50:58.078815Z",
+      "from_logs_update": ""
     }
   }
 }

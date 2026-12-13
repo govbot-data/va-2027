@@ -207,7 +207,8 @@
     "logs_latest_update": "2026-11-28T06:31:50Z",
     "text_extraction_unavailable": {
       "reason": "placeholder_only",
-      "checked_at": "2026-11-28T06:44:52.634941Z"
+      "checked_at": "2026-12-13T19:48:37.268178Z",
+      "from_logs_update": "2026-11-28T06:31:50Z"
     }
   }
 }
