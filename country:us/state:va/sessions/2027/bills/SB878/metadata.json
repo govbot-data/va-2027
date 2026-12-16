@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB878",
+  "title": "Virginia Fair Housing Law; Virginia Residential Landlord and Tenant Act; tenant screenings and background checks; adverse action.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Fair Housing Law; Virginia  Residential Landlord and Tenant Act; tenant screenings and background checks;  adverse action. Removes from consideration as an  exemption from unlawful discriminatory housing practices the authority of an  owner or managing agent of a rental property to reject an applicant for rental  housing due to a conviction of the illegal manufacture or distribution of a  controlled substance or to reject an applicant because he poses a clear and  present threat of substantial harm to others or to the dwelling itself. The  bill also removes the authority of an owner or managing agent of a rental  property to require disclosure by an applicant of any criminal convictions and  to require as a condition of acceptance of the rental application that the  applicant consent in writing to a criminal record check to verify disclosures  made by the applicant in the rental application. The bill prohibits a  landlord covered by the Virginia Residential Landlord and  Tenant Act from evaluating an applicant for a residential tenancy based  on certain criminal background information, as specified  in the bill. The bill requires a landlord that takes adverse action, as defined  in the bill, against an applicant to provide such applicant, within three days,  with a written notice stating his reasons for doing so  along with a copy of any consumer report or record the landlord used to make  the determination."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb878"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB878",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB878/text/SB878",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB878",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

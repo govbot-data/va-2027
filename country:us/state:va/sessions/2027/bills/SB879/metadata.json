@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB879",
+  "title": "Abandoned and neglected cemeteries; operating hours; penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Abandoned and neglected cemeteries; operating hours; penalty. Permits localities to establish and enforce  operating hours for cemeteries it has determined to be abandoned and neglected.  The bill also makes it a Class 4 misdemeanor for trespass during the nighttime  on abandoned and neglected cemeteries for which a locality has established  operating hours. Current law bars persons from entering cemeteries during the  nighttime without the consent of the owner, proprietor, or custodian."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb879"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB879",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB879/text/SB879",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB879",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

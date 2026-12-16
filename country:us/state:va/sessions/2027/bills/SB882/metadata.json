@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB882",
+  "title": "Reduced speed limits; high pedestrian traffic corridors.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Reduced speed limits; high pedestrian traffic corridors.  Authorizes localities to, by ordinance, reduce the speed limit in a high  pedestrian traffic corridor during periods of concentrated pedestrian crossing  by no more than 15 miles per hour below the posted speed limit and to a speed  limit of no less than 15 miles per hour, subject to the requirements in the  bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb882"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB882",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB882/text/SB882",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-11",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB882",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
