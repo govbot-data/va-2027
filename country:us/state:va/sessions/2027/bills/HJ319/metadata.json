@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HJ319",
+  "title": "General Assembly; 2027 Session schedule.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "General Assembly; 2027 Session schedule. Establishes a schedule for the conduct of business coming before the 2027 Regular Session of the General Assembly of Virginia."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hj319"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Herring",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Herring\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HJ319",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HJ319/text/HJ319",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HJ319",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

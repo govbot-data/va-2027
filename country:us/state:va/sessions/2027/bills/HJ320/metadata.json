@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HJ320",
+  "title": "General Assembly; 2028 Session prefiling schedule.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "General Assembly; 2028 Session prefiling  schedule. Establishes a schedule for the prefiling period for the 2028  Regular Session of the General Assembly of Virginia."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hj320"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Herring",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Herring\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HJ320",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HJ320/text/HJ320",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-17",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HJ320",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
