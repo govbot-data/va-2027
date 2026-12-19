@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1541",
+  "title": "When appeal by the Commonwealth allowed.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "When appeal by the Commonwealth allowed.  Permits the Commonwealth to appeal from a circuit court order prohibiting  the use of certain evidence at trial on the grounds such evidence was obtained  in violation of any provision of the Code of Virginia prohibiting illegal  searches and seizures and protecting rights against self-incrimination,  provided the Commonwealth certifies that the appeal is not taken for purpose of  delay and that the evidence is substantial proof of a fact material in the  proceeding. Current law only permits the Commonwealth to appeal from such an  order if the prohibited evidence was obtained in violation of the provisions of  the Fourth, Fifth, or Sixth Amendments to the Constitution of the United States  or Article I, Section 8, 10, or 11 of the Constitution of Virginia prohibiting  illegal searches and seizures and protecting rights against self-incrimination.  The bill also contains technical amendments. This bill is a recommendation of  the Virginia Criminal Justice Conference."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1541"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Hyland F. \"Buddy\" Fowler, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hyland F. \\\"Buddy\\\" Fowler, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1541",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1541/text/HB1541",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-18",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1541",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
