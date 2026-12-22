@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1549",
+  "title": "Department of Education; school boards; policies regarding the intentional use of instructional technology.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Education; school boards;  policies regarding the intentional use of instructional technology. Directs  the Department of Education to develop, publicly post, and make available to  each school board by June 30, 2028, model policies on the intentional use of  instructional technology, as that term is defined in  the bill, in public schools that, among other things, (i) include policies and  procedures for minimizing screen-based distractions in public school classrooms  and instructional environments; (ii) include guidance on preventing the  unstructured use of devices and ensuring the intentional use of instructional  technology in public school classrooms; (iii) establish  recommended limitations on daily and weekly instructional screen time  limitations for students in grade levels kindergarten through grade 12 that  ensure the recommended maximum amount of instructional screen time decreases as  grade level decreases; and (iv) include policies prohibiting the use of any  devices or instructional technology by any public school student in grade two  or below, with certain exceptions. The bill directs each school board to develop  and implement by the 2029-2030 school year policies that are consistent with,  but may be more comprehensive than, the model policies developed by the  Department pursuant to the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1549"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Sam Rasoul",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sam Rasoul\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1549",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1549/text/HB1549",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1549",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

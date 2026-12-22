@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1552",
+  "title": "Virginia Water Quality Improvement Fund; Virginia Natural Resources Commitment Fund renamed; Virginia Agricultural Best Management Practices Fund.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Water Quality Improvement Fund; Virginia Natural  Resources Commitment Fund renamed; Virginia Agricultural Best Management  Practices Fund. Renames the Virginia Natural Resources Commitment Fund as  the Virginia Agricultural Best Management Practices Fund  (the Fund), repeals outdated language regarding distributions from the  Fund, and directs the Department of Conservation and Recreation to include  certain appropriate percentages for distributions when determining annual  funding amounts for the Fund for effective soil and water  conservation technical assistance and implementation of agricultural  best management practices."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1552"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1552",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1552/text/HB1552",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1552",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1553",
+  "title": "Workplace violence policy required for certain employers; civil penalty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Workplace violence policy required for certain employers;  civil penalty. Requires any employer of 100 or more employees to develop,  implement, and maintain a workplace violence policy no later than January 1,  2028. The bill includes requirements for such a policy, such as procedures and  methods for employee reporting of incidents and post-incident investigations.  Employers subject to the bill are required to maintain documentation of  workplace violence incidents for not less than five years. An employer that  violates the provisions of the bill shall be subject to a civil penalty of not  more than $1,000 per violation. The bill prohibits retaliation from an employer  on the basis of reporting a workplace violence incident and provides that any  employee who makes a report of workplace violence shall be immune from civil  liability. The bill has a delayed effective date of January 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1553"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1553",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1553/text/HB1553",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1553",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

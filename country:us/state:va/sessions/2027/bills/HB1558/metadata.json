@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1558",
+  "title": "Comprehensive children's health care coverage program.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Comprehensive children's health care coverage program.  Directs the Department of Medical Assistance Services to establish a program to  provide state-funded comprehensive health care coverage for individuals in the  Commonwealth who are (i) under 19 years of age and (ii) not covered under a group health plan or health  insurance coverage or otherwise eligible for medical assistance services  through the Commonwealth's program of medical assistance services established  pursuant to Title XIX or XXI of the Social Security Act. The bill also requires  the Department to ensure that all program information is made available in a  manner that is accessible to individuals with limited English proficiency and  individuals with disabilities through the provision of language access  services, including oral interpretation and written translation, free of charge and to ensure that information obtained by the program  remains confidential and is not disclosed for any purpose not related to the  administration of the program or any purpose related to civil immigration  enforcement unless the subject of the information consents to such disclosure  or the requesting agency presents a valid judicial order, subpoena, or warrant.  The bill requires the Department to seek all federal waivers and other approvals necessary to  maximize federal financial participation in the cost of carrying out the  program established by the bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1558"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1558",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1558/text/HB1558",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1558",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

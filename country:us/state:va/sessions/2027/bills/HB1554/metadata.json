@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1554",
+  "title": "Average teacher salary in the Commonwealth; national average.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Average teacher salary in the Commonwealth; national  average. Requires the Governor's introduced  budget bills for the 2028 and 2029 Regular Sessions of the General Assembly to propose funding for, and state funding to be provided pursuant to the general appropriation act  enacted during any regular or special session of the General Assembly during  2028 or 2029 to fund, the Commonwealth's share of compensation supplement  incentives for Standards of Quality-funded instructional and support positions  sufficient to increase the average teacher salary in the Commonwealth to at  least the national average teacher salary by the end of fiscal year 2030 and  establishes a detailed timeline and process for satisfying such requirement."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1554"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Nadarius E. Clark",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Nadarius E. Clark\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1554",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1554/text/HB1554",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1554",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1545",
+  "title": "Department of Transportation; scanning microchips of deceased cats and dogs found on highways.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Department of Transportation; scanning microchips of  deceased cats and dogs found on highways. Directs the Department of  Transportation to update its procedures, policies, and manuals to require, when  safe and practicable to do so, its employees and any contractors engaged in the  maintenance of any highway to make a reasonable attempt to scan or cause to be  scanned any deceased cat or dog found on such highway for an embedded  microchip, and permits contacting the animal control officer serving the  locality in which such cat or dog was found for such an attempt to scan for an  embedded microchip. The bill requires that such updates specify that (i) if a  located microchip is registered to an owner of such cat or dog and indicates  the contact information of such owner, the Department is required to make every  reasonable attempt to contact such owner to notify such owner that such cat or  dog is deceased and (ii) the Department is required to maintain certain documentation  for at least 30 days after such cat or dog is found."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1545"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Joseph P. McNamara",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joseph P. McNamara\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1545",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1545/text/HB1545",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-19",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1545",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

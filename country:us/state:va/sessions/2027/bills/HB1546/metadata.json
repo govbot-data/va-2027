@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1546",
+  "title": "Food retail establishments; self-service checkout price reduction.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Food retail establishments; self-service checkout price  reduction. Requires food retail establishments, as defined in the bill, to provide a customer who utilizes a  self-service checkout kiosk to purchase goods valued at $500 or less with a 10  percent price reduction. Under the bill, certain goods and services, including  alcohol, lottery tickets, nicotine products, tobacco products, cannabis  products, marijuana products, kratom products, medicines, vitamins, minerals,  supplements, prepaid gift cards, money orders, cashier's checks, and  transactions requesting cash back, are not eligible for the 10 percent price  reduction. The bill makes any violation of the 10 percent price reduction  requirement a violation of the Virginia Consumer Protection Act and subject to the enforcement mechanisms provided under  the Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1546"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Joshua G. Cole",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joshua G. Cole\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1546",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1546/text/HB1546",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-20",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1546",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
