@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HJ322",
+  "title": "Study; Virginia Criminal Sentencing Commission; work group; standard conditions of community supervision; report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Study; Virginia Criminal Sentencing Commission; work group;  standard conditions of community supervision; report. Requests the Virginia  Criminal Sentencing Commission to convene a work group  to study standard conditions of community supervision, including standardized  special conditions for gang supervision. The bill requests the Virginia  Criminal Sentencing Commission to complete its meetings by October 1, 2027, and  to report its findings and recommendations to the Governor and General Assembly  no later than November 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hj322"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Cole, J.G.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cole, J.G.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HJ322",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HJ322/text/HJ322",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HJ322",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

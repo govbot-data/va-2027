@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1559",
+  "title": "Court Date Reminder Program established; work group; report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Court Date Reminder Program established; work group;  report. Establishes a Court Date Reminder Program, to be developed or  procured by the Executive Secretary of the Supreme Court of Virginia, for the  purpose of reminding criminal defendants to appear at each of their scheduled  court appearances. The bill directs the Program to send a text message  notification to any defendant with a criminal case in general district court or  circuit court for whom the court has a telephone number prior to any scheduled  hearing that requires his appearance and allows a defendant to opt out of  participating in the Program. The Program has a delayed effective date of July  1, 2028.  The bill also directs the Executive Secretary of the Supreme  Court of Virginia to convene a Court Date Reminder  Program work group to advise on the implementation and expansion of the Program  and submit a report of its findings and recommendations to the Supreme Court of  Virginia and the Chairs of the House and Senate Committees for Courts of  Justice by December 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1559"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Patrick A. Hope",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Patrick A. Hope\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1559",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1559/text/HB1559",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-21",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1559",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

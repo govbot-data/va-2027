@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1563",
+  "title": "Appeals; procedure on appeal.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Appeals; procedure on appeal. Provides that a panel of  the Court of Appeals may dispense with oral argument if such panel unanimously  decides that such oral argument is unnecessary because the facts and legal arguments  are adequately presented in the briefs and the record such that the decisional  process would not be significantly aided by oral argument. The bill satisfies the reenactment clause set forth in Chapter 612  of the Acts of Assembly of 2025 that provides that such provision shall expire  on June 30, 2027, unless reenacted by the 2027 Session of the General Assembly."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1563"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Patrick A. Hope",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Patrick A. Hope\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1563",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1563/text/HB1563",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1563",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

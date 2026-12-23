@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB883",
+  "title": "App store age rating; civil penalties; civil action.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "App store age rating; civil  penalties; civil action. Requires a developer of an app to assign an age  rating to such app and provide such rating to any app store provider that has at  least 5,000 apps available for download and that is made available to account  holders. The bill requires an app store provider to display such ratings on its  app store and requires parental controls to govern access to apps for a child's account, defined as an  account for an individual younger than 13 years of age, via an  affiliated parent account. Such parental controls are required to default to  the most restrictive settings associated with the child's age rating. The bill  also requires an app store provider to (i) annually audit the accuracy of the  age ratings on its app store through consultation with a qualified third party,  (ii) implement and maintain a process for an account holder to submit  complaints related to age ratings or parental controls, and (iii) submit a  report to the Attorney General by September 1 of each year detailing such  audits and complaints and a summary and assessment of such provider's age  rating process and parental controls. The bill has a delayed effective date of  July 1, 2028, and is a recommendation of the Joint  Commission on Technology and Science."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb883"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB883",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB883/text/SB883",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-22",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB883",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
