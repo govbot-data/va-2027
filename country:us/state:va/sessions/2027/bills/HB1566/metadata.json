@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1566",
+  "title": "Artificial Intelligence Workforce Impact Act established; workforce planning; report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Artificial Intelligence Workforce Impact Act established;  workforce planning; report. Establishes reporting requirements for each  state agency in the Commonwealth relating to the impact of artificial intelligence  on the workforce. The bill requires each agency to determine anticipated  artificial intelligence-related workforce impacts prior to deployment of any  artificial intelligence system and, beginning on September 1, 2028, submit  annual reports to the Department of Human Resource Management detailing  workforce impacts that occurred during the preceding fiscal year. If an agency  reasonably anticipates or identifies 10 or more workforce impacts within a  fiscal year, the bill requires such agency to submit an Artificial Intelligence  Workforce Transition Plan to the Department. Such plan shall be submitted  within 90 days of deployment, if based on anticipated impacts, and within 180  days of the date of identification, if based on actual impacts.  The bill provides that a state employee whose job is  eliminated, materially changed, or restructured due to the use of one or more  artificial intelligence systems shall be eligible for (i) retraining or  upskilling programs coordinated through the Department and the Virginia  Community College System; (ii) benefits provided under the Virginia Department  of Human Resource Management Policy 1.30, Layoff, and the Workforce Transition  Act; (iii) career transition services offered through the Virginia Employment  Commission; and (iv) any additional support measures offered by the Department.    The bill requires the Department to review the information  received by agencies under the bill and submit an annual report to the  Governor, the Secretary of Administration, the Joint Legislative Audit and  Review Commission, and the Chairs of the House Committees on Appropriations and  Communications, Technology and Innovation and the Senate Committees on Finance  and Appropriations and General Laws and Technology by November 1 of each year."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1566"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Michael B. Feggans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael B. Feggans\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1566",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1566/text/HB1566",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1566",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

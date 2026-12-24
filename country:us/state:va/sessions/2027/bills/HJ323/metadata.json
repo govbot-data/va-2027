@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HJ323",
+  "title": "Study; Department of Energy; feasibility of utilizing state-owned military installations for advanced nuclear energy development; report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "joint resolution"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Study; Department of Energy; feasibility of utilizing  state-owned military installations for advanced nuclear energy development;  report. Requests the Department of Energy (the Department), in  collaboration with the Department of Military Affairs and the Virginia Nuclear  Energy Consortium Authority, to study the feasibility of utilizing state-owned  or state-controlled military installations for advanced nuclear energy  development, including small modular reactors, microreactors, or other advanced  nuclear energy technologies. The resolution directs the Department to request  participation of Phase I and Phase II Utilities and  electric cooperatives in conducting the study, to complete its meetings by November  30, 2027, and to prepare and submit a report on its findings and  recommendations to the Governor and General Assembly no later than the first  day of the 2028 Regular Session of the General Assembly."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hj323"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Feggans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Feggans\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HJ323",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HJ323/text/HJ323",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HJ323",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

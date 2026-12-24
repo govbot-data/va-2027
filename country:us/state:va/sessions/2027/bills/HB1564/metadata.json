@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1564",
+  "title": "Real property tax exemption; surviving spouses of members of the armed forces who died in the line of duty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Real property tax exemption; surviving spouses of members  of the armed forces who died in the line of duty. Authorizes localities by  ordinance to provide a total exemption from real property taxes regardless of  assessed value beginning in taxable year 2027 for surviving spouses of members  of the armed forces who died in the line of duty. Under current law, a total  exemption is only allowed for such surviving spouses for those dwellings in the  locality with assessed values in the most recently ended tax year that are not  in excess of the average assessed value for such year of a dwelling situated on  property that is zoned as single family residential."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1564"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Michael B. Feggans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael B. Feggans\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1564",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1564/text/HB1564",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1564",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

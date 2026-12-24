@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1565",
+  "title": "Virginia Public Procurement Act; preference for Virginia goods; school nutrition programs; repeals sunset.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Public  Procurement Act; preference for Virginia goods; school nutrition programs;  repeals sunset. Provides that, in the case of procurement of goods by  manufacturers, if the lowest responsive and responsible bidder is not a  resident of Virginia and the bid of any Virginia resident is within 10 percent  of such bid, the lowest responsive and responsible bidder that is a Virginia  resident shall be granted the option to match the price of the lowest  responsive and responsible bidder. The bill also provides that, in the case of procurement of agricultural products  intended for school nutrition programs, if the bid  of any responsive and responsible bidder offering agricultural products produced  or processed in Virginia is within 20 percent of the lowest responsive and  responsible bid, the lowest responsive and responsible bidder offering such  Virginia agricultural products shall be granted the option to match the price  of the lowest responsive and responsible bidder. The bill repeals the sunset on provisions of law providing preference for  Virginia goods in procurement that are set to expire on July 1, 2028."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1565"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Michael B. Feggans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael B. Feggans\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1565",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1565/text/HB1565",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1565",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
