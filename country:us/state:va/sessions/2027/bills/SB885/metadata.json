@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB885",
+  "title": "Administration of state government; prohibited applications and websites.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Administration of state government; prohibited applications  and websites. Excludes any application or website operated by any entity  that has been the subject of, or covered by, a qualified divestiture under the federal  Protecting Americans from Foreign Adversary Controlled Applications Act (P.L.  118-50, Division H), including any entity referenced by the President of the United States in Executive Order 14352, published  on September 25, 2025, from the provision prohibiting any  (i) employee or agent of any public body or (ii)  person or entity contracting with any public body from downloading or using any  application or accessing any website developed by ByteDance Ltd. or Tencent  Holdings Ltd., including TikTok or WeChat, (a) on  any government-issued device or government-owned or government-leased equipment  or (b) while connected to any wired or wireless  internet network owned, operated, or maintained by the Commonwealth."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb885"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB885",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB885/text/SB885",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB885",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB888",
+  "title": "Law-enforcement officers; use of wearable electroshock devices prohibited.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Law-enforcement officers; use of  wearable electroshock devices prohibited. Prohibits  a law-enforcement officer from using a wearable electroshock device, defined in  the bill as a weapon worn as a glove that is designed to  temporarily incapacitate a person through the controlled delivery of an  electric shock, during an arrest or detention."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb888"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB888",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB888/text/SB888",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB888",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

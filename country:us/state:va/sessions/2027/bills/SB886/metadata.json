@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB886",
+  "title": "Health insurance; limit on cost-sharing payments for epinephrine injectors.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Health insurance; limit on cost-sharing payments for  epinephrine injectors. Prohibits health insurance companies and other  carriers from setting an amount exceeding $60 for a two-pack of covered epinephrine  injectors that a covered person is required to pay at the point of sale. The  bill also prohibits a provider contract between a carrier or its pharmacy  benefits manager and a pharmacy from containing a provision (i) authorizing the  carrier's pharmacy benefits manager or the pharmacy to charge, (ii) requiring  the pharmacy to collect, or (iii) requiring a covered person to make a  cost-sharing payment for a covered two-pack of epinephrine injectors in an  amount that exceeds such limitation. This bill is a recommendation of the Health  Insurance Reform Commission."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb886"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB886",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB886/text/SB886",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB886",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

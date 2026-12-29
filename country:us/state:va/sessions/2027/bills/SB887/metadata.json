@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB887",
+  "title": "Child labor; employment prohibited; retailers of electronic smoking devices or cannabis; obscene entertainment; casinos.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Child labor; employment prohibited; retailers of electronic  smoking devices or cannabis; obscene entertainment; casinos. Prohibits  children under the age of 18 from working in or about an establishment whose primary  business is (i) the retail sale of electronic smoking devices or cannabis, (ii) entertainment of an obscene nature, or (iii) casino gaming."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb887"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB887",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB887/text/SB887",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB887",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

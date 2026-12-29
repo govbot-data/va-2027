@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB889",
+  "title": "Coverage for and administration of immunizations.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Coverage for and administration of immunizations.  Amends the definition of 'preventive services' to include  immunizations included on the immunization schedule developed and published by  the American Academy of Pediatrics or the American Academy of Family  Physicians. Under current law, preventive services are required to be covered  by health insurance carriers without cost-sharing requirements. Additionally,  the bill authorizes pharmacists and pharmacy technicians, under the supervision  of a pharmacist, to administer immunizations included on the immunization  schedule developed and published by the Advisory  Committee on Immunization Practices, the American Academy of Pediatrics, or the  American Academy of Family Physicians. Under current law, such authorization is  limited to immunizations included on the immunization schedule published by the  Centers for Disease Control and Prevention and the COVID-19  vaccine."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb889"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB889",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB889/text/SB889",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-28",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB889",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

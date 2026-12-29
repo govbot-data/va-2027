@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB884",
+  "title": "Virginia Residential Landlord and Tenant Act; confidentiality of tenant records; confidential information.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Residential Landlord and Tenant Act; confidentiality of tenant records;  confidential information. Prohibits any landlord from inquiring about the  immigration or citizenship status of a tenant, prospective tenant, authorized  occupant, guest, invitee, or former tenant or from requiring any such  individual to make any statement, representation, or certification concerning  such status prior to, at the commencement of, or for the duration of a tenancy. The bill further prohibits  any landlord or managing agent from releasing confidential information, as  defined in the bill, and non-confidential information  about a tenant, prospective tenant, authorized occupant, guest, invitee, or  former tenant without meeting certain conditions. The bill prohibits any public body, as defined in the bill, from compelling a landlord or  managing agent to inquire about, compile, disclose, report, or provide any information  regarding the immigration or citizenship status of a tenant, prospective tenant, authorized occupant, guest, invitee, or former tenant. Finally, the bill  provides that, in the case of a landlord's or  managing agent's unauthorized release of confidential information, a tenant, prospective tenant,  authorized occupant, guest, invitee, or former tenant shall be entitled  to recover statutory damages equal to twice the monthly  rent of the tenancy or prospective tenancy and reasonable attorney fees."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb884"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB884",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB884/text/SB884",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-23",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB884",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
