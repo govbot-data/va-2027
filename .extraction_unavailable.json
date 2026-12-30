@@ -1,32 +1,87 @@
 [
   {
-    "bill_id": "SB886",
+    "bill_id": "HB1570",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB886/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1570/metadata.json"
   },
   {
-    "bill_id": "SB887",
+    "bill_id": "SB891",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB887/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB891/metadata.json"
   },
   {
-    "bill_id": "SB884",
+    "bill_id": "HB1573",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB884/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1573/metadata.json"
   },
   {
-    "bill_id": "SB889",
+    "bill_id": "HB1567",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB889/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1567/metadata.json"
   },
   {
-    "bill_id": "SB888",
+    "bill_id": "SB894",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB888/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB894/metadata.json"
   },
   {
-    "bill_id": "SB885",
+    "bill_id": "HB1571",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB885/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1571/metadata.json"
+  },
+  {
+    "bill_id": "SB892",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB892/metadata.json"
+  },
+  {
+    "bill_id": "HB1576",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1576/metadata.json"
+  },
+  {
+    "bill_id": "SJ299",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SJ299/metadata.json"
+  },
+  {
+    "bill_id": "HB1569",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1569/metadata.json"
+  },
+  {
+    "bill_id": "HB1574",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1574/metadata.json"
+  },
+  {
+    "bill_id": "HB1575",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1575/metadata.json"
+  },
+  {
+    "bill_id": "SB890",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB890/metadata.json"
+  },
+  {
+    "bill_id": "HB1568",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1568/metadata.json"
+  },
+  {
+    "bill_id": "HB1572",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1572/metadata.json"
+  },
+  {
+    "bill_id": "HB1577",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1577/metadata.json"
+  },
+  {
+    "bill_id": "SB893",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB893/metadata.json"
   }
 ]
