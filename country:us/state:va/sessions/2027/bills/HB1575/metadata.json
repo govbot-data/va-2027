@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1575",
+  "title": "Youth Well-Being and Digital Accountability Act.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Youth Well-Being and Digital  Accountability Act. Establishes the Youth Well-Being  and Digital Accountability Fund (the Fund), Youth Well-Being and Digital Accountability Authority (the Authority), and Youth Well-Being  and Digital Accountability Board (the Board) to  administer funds received from claims concerning harms to youth mental health  or well-being. The bill directs the Authority and  Board to begin operation once there is at least $50 million  in the Fund and describes the powers and duties of the Authority with regards  to administering the Fund."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1575"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Debra D. Gardner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Debra D. Gardner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1575",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1575/text/HB1575",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1575",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

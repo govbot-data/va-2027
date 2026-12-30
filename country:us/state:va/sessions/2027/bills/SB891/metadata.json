@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB891",
+  "title": "Electric utilities; cost recovery; electric transmission and distribution infrastructure serving data centers.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; cost recovery; electric transmission  and distribution infrastructure serving data centers. Prohibits Dominion  Energy and Appalachian Power from allocating to or recovering from any customer  that is not a data center any cost associated with the construction or  extension of any electric distribution or transmission infrastructure that  primarily serves the electric load of a data center,  including the cost of any associated land acquisition."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb891"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB891",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB891/text/SB891",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB891",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

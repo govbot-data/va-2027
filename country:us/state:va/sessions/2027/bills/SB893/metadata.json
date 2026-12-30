@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB893",
+  "title": "Retail sales and use tax; data center exemption expiration.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Retail sales and use tax; data center exemption expiration.  Ends the data center retail sales and use tax exemption, and any extensions  thereof, on and after July 1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb893"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB893",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB893/text/SB893",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB893",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

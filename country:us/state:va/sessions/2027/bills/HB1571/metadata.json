@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1571",
+  "title": "Local school boards; parental notification; students who receive passing grade but fail to meet proficiency standards.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Local school boards; parental notification; students who  receive passing grade but fail to meet proficiency standards. Requires each  local school board to enact a policy to require that timely written  notification is provided to the parents of any student who receives a passing  grade in any subject, class, or course on any report card but does not meet the  proficiency standards for such subject, class, or course based on Standards of  Learning assessment or National Assessment of Educational Progress assessment  results. The bill requires each such written notification to include (i) a  detailed explanation of the difference between grades earned by a student in a  subject, class, or course and such student's demonstration of proficiency in  such subject, class, or course; (ii) an  individualized plan for the student to achieve proficiency;  and (iii) information about any tutoring or other resources that may be  available and likely to aid the student in the achievement of proficiency. The  bill also requires, after such written notification, the parent to receive  regular progress reports on the student's progress toward achieving  proficiency."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1571"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1571",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1571/text/HB1571",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-28",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1571",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

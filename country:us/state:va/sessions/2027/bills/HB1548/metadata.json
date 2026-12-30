@@ -28,6 +28,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Michael B. Feggans\"}",
       "organization_id": null
+    },
+    {
+      "name": "Atoosa R. Reaser",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Atoosa R. Reaser\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -44,7 +52,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1548F160",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1232599.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
   "citations": [],
   "sources": [
     {

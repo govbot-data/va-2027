@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1573",
+  "title": "Enhanced tangible personal property tax relief.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Enhanced tangible personal property tax relief.  Requires that, beginning with tax year 2028, each county, city, or town that  levies a tangible personal property tax and receives reimbursement under the  Personal Property Tax Relief Act (PPTRA) for qualifying vehicles shall reduce  its local tax rate on qualifying vehicles to no greater than $0.000001 per $100  of the first $5,000 of the assessed value of the qualifying vehicle. The bill  also requires any county, city, or town receiving reimbursement to apply such reduced tax rate to the first $5,000 of the  assessed value of a qualifying vehicle before applying the standard PPTRA  relief authorized by current law. Beginning in tax year 2029, if a locality's  revenues grow by five percent or more in a given year, the eligible assessed  value increases by $5,000 in that locality up to a total assessed value of  $20,000."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1573"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Joseph P. McNamara",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joseph P. McNamara\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1573",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1573/text/HB1573",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1573",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

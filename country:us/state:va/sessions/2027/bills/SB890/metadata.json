@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB890",
+  "title": "Siting of data centers; local referendum required.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Siting of data centers; local referendum required.  Requires that, prior to a locality approving any  rezoning application, special exception, or special use permit for the siting  of a data center, a referendum on the question of whether a data center may be  approved in such locality is approved by the voters  of such locality. The bill provides that notice of the election must be  published in a newspaper of general circulation in the locality once a week for  three consecutive weeks prior to such election. The bill  also provides that, if a majority of the voters voting in the election  vote 'Yes,' the governing body of the locality  shall proceed to consider any such rezoning  application, special exception, or special use permit  on its merits following its regular processes. Finally, the bill provides that  the governing body of any locality that holds such a  local referendum shall be prohibited from holding another referendum for any rezoning application, special exception, or special use  permit for the siting of a data center proposed to be developed at the  same location for a period of three years from the date of the last referendum."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb890"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Stuart",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stuart\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB890",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB890/text/SB890",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB890",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

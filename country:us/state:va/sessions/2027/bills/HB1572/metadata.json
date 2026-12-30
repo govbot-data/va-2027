@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1572",
+  "title": "Individual income tax; deductions; uncovered medical expenses.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Individual income tax; deductions; uncovered medical  expenses. Creates a deduction, beginning in tax year 2027, for uncovered  medical expenses exceeding five percent of adjusted gross  income and not otherwise deducted from Virginia adjusted gross income in an  amount equal to the lesser of (i) the amount of the expenses and (ii) either $1,000 for taxpayers age  40 or younger; $1,500 for taxpayers age 41 to 50; $2,000 for taxpayers age  51 to 60; $3,500 for taxpayers age 61 to 70; or $5,000 for taxpayers age 71  and older."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1572"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1572",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1572/text/HB1572",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-28",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1572",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

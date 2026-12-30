@@ -44,7 +44,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Fiscal Impact Statement: HB1538F160",
+      "links": [
+        {
+          "url": "https://lis.blob.core.windows.net/files/1232600.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "fiscal-note"
+    }
+  ],
   "citations": [],
   "sources": [
     {

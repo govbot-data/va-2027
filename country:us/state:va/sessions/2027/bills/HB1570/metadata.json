@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1570",
+  "title": "Waterworks and sewage treatment works; cybersecurity requirements.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Waterworks and sewage treatment works; cybersecurity  requirements. Requires covered facilities, defined in  the bill as certain waterworks and sewage treatment works, to establish and maintain a cybersecurity program  protecting their information technology and  operational technology. The bill requires covered facilities to complete a  cybersecurity assessment and submit a certification of compliance to the  Department of Health for waterworks or the Department of Environmental Quality  for sewage treatment works at least once every three years and following any  material architecture change, defined in the bill. The bill requires a covered  facility to implement a corrective action plan for material cybersecurity deficiencies identified in an  assessment. The bill requires a covered facility to report any cybersecurity  incident that materially affects or has the reasonable potential to materially  affect its operations or public health to the relevant Department and the  Virginia Fusion Center within 24 hours after discovery of the cybersecurity  incident. The bill has a delayed effective date of July 1, 2028, and requires covered facilities to begin their initial  cybersecurity assessment and certification by January 1, 2029."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1570"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Michael B. Feggans",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Michael B. Feggans\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1570",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1570/text/HB1570",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-25",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1570",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

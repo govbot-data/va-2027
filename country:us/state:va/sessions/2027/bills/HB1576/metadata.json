@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1576",
+  "title": "Elections; form of ballot; party identification of candidates; constitutional offices.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Elections; form of ballot; party identification of  candidates; constitutional offices. Provides that any candidate for a  constitutional office who is nominated by a political party or at a primary election  shall be identified on the ballot by the name of his political party.  Currently, only candidates for federal, statewide, and General Assembly offices  are so identified. The constitutional offices are those of the treasurer,  sheriff, attorney for the Commonwealth, clerk of court, and commissioner of the revenue."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1576"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Debra D. Gardner",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Debra D. Gardner\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1576",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1576/text/HB1576",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1576",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

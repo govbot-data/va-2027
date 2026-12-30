@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB894",
+  "title": "Display of license plate; only rear plate required; exception.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Display of license plate; only rear plate required;  exception. Permits every registered motor vehicle to display a single  license plate issued by the Department of Motor Vehicles on the rear of the  vehicle, except for tractor trucks, which shall display such license plate on  the front of the vehicle. Current law requires license plates to be displayed on the front and rear of most such  vehicles."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb894"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Craig",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB894",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB894/text/SB894",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB894",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
