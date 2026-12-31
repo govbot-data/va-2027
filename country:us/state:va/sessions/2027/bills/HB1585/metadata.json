@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1585",
+  "title": "Obstructing places of worship; penalty.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Obstructing places of worship; penalty. Creates a Class  1 misdemeanor for any person who (i) by force or threat of force, or by  physical obstruction, intentionally injures, intimidates, or interferes with, or  attempts to injure, intimidate, or interfere with, another person because such  other person is or has been, or in order to intimidate such person or any other  person or any class of persons from, attending a place of worship or (ii)  within 50 feet from a place of worship, knowingly or intentionally engages in a  course of conduct that places another person in reasonable fear for his safety.  The bill defines 'place of worship' as any church, synagogue, mosque,  or other building or place used for religious worship and includes any school,  educational facility, or community center owned or operated by a church or  religious body.  The bill also provides that (a) the provisions of the bill  shall not be construed to (1) place any restriction on the content of any  message that anyone may wish to communicate to anyone else, either inside or  outside a place of worship, or (2) infringe on any  protections for religious freedom pursuant to relevant law and (b) such  provisions shall not preclude prosecution under any other statute."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1585"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Marcus B. Simon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marcus B. Simon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1585",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1585/text/HB1585",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1585",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

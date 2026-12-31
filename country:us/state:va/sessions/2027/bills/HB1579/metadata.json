@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1579",
+  "title": "Preliminary removal hearings; motions for production of evidence; initial visitation between a parent and a removed child.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Preliminary removal hearings; motions for production of  evidence; initial visitation between a parent and a removed child. Provides  that at the removal hearing of a child alleged to have been abused or  neglected, or prior to any subsequent hearings, a parent, guardian, legal  custodian, or other person standing in loco  parentis, or counsel or guardian ad litem for the child or a party, may make a  motion for the production of evidence or discovery. The bill further requires  that an initial visit between a child who is removed and such child's parent, siblings, guardian, legal custodian,  or other person standing in loco parentis shall occur as soon as possible but  in no case later than within 14 days of the placement of such child unless the  court determines that such visitation would not be in the best interests of the  child."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1579"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Virgil Thornton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Virgil Thornton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1579",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1579/text/HB1579",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1579",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

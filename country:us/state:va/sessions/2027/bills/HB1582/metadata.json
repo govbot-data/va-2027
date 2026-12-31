@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1582",
+  "title": "Individual income tax deduction; tips and overtime compensation.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Individual income tax deduction; tips and overtime  compensation. Provides, for taxable years beginning on and after January 1,  2028, an income tax deduction for the amount of tips received during the  taxable year that are included on statements furnished to the employer for  federal tax purposes. The bill also establishes, for taxable years beginning on  and after January 1, 2028, an income tax deduction for any overtime  compensation, defined in the bill, received by an employee who is not exempt  from overtime compensation rules pursuant to the federal Fair Labor Standards  Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1582"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Anne Ferrell Tata",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Anne Ferrell Tata\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1582",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1582/text/HB1582",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1582",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

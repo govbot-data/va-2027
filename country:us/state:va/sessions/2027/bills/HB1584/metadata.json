@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1584",
+  "title": "Virginia Conservation Easement Act; definitions; federally recognized tribes.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Conservation Easement Act; definitions; federally  recognized tribes. Provides that a federally recognized tribe, as defined in the bill, can be a conservation easement holder and  that such a tribe is not bound by the same  restrictions placed on other types of easement holders regarding the location  of a principal office or the duration of existence."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1584"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Marcus B. Simon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marcus B. Simon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1584",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1584/text/HB1584",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1584",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

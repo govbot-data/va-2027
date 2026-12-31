@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "HB1570",
-  "title": "Waterworks and sewage treatment works; cybersecurity requirements.",
+  "title": "Waterworks and sewage treatment works, certain; cybersecurity requirements.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -64,6 +64,7 @@
       "reason": "placeholder_only",
       "checked_at": "2026-12-30T12:22:48.549728Z",
       "from_logs_update": ""
-    }
+    },
+    "content_latest_update": "2026-12-31T12:46:56Z"
   }
 }

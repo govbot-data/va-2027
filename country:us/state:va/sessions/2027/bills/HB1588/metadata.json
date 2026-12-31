@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1588",
+  "title": "Standards of Learning for history and social science; history of organized labor in the Commonwealth and the United States.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Standards of Learning for history and social science;  history of organized labor in the Commonwealth and the United States. Requires  the Board of Education to include in the Standards of Learning for history and social  science the study of the history of organized labor  in the Commonwealth and the United States. The bill further requires the Board,  during its next regularly scheduled revision of the Standards of Learning for  history and social science, to incorporate such content into the Standards of  Learning for the Virginia and United States History course and such other  courses as it deems appropriate and any associated instructional guides."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1588"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jeion A. Ward",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeion A. Ward\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1588",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1588/text/HB1588",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1588",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

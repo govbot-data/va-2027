@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1580",
+  "title": "Internet publication of personal information of employees of state or local department of social services.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Internet publication of personal information of employees  of state or local department of social services. Adds employees of a local  department of social services or the State Department of Social Services to the  definition of 'public official' for the purposes of prohibiting the  Commonwealth from publishing a public official's personal information on the internet. The bill provides that the demand in writing required  to prohibit the publication of such personal information shall be effective for  a period of four years, provided that such employee remains continuously  employed at a local department of social services or the State Department of  Social Services throughout the four-year period."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1580"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Virgil Thornton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Virgil Thornton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1580",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1580/text/HB1580",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1580",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

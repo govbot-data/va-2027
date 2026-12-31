@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1586",
+  "title": "Divorce; restoration or resumption of use of former or maiden name.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Divorce; restoration or resumption of  use of former or maiden name. Removes the requirement that a party  who changed his name by reason of a marriage restore or resume use of such  party's former name or maiden name pursuant to a divorce by a court order."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1586"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jeion A. Ward",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeion A. Ward\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1586",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1586/text/HB1586",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1586",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

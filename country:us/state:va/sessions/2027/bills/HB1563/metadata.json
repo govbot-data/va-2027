@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "HB1563",
-  "title": "Appeals; procedure on appeal.",
+  "title": "Court of Appeals of Virginia, appeals; procedure on appeal.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -64,6 +64,7 @@
       "reason": "placeholder_only",
       "checked_at": "2026-12-23T11:54:51.177294Z",
       "from_logs_update": ""
-    }
+    },
+    "content_latest_update": "2026-12-31T12:46:55Z"
   }
 }

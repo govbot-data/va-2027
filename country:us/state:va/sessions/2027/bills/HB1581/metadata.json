@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1581",
+  "title": "Consumer Data Protection Act; artificial intelligence systems; training data; data retention.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Consumer Data Protection Act; artificial intelligence  systems; training data; data retention. Allows a consumer, as defined in  the Consumer Data Protection Act, to exercise the right to opt out of the  processing of the consumer's personal data for purposes of use as training data  for an artificial intelligence system, as those terms are defined in the bill.  The bill also requires a controller to not process personal data for longer  than is reasonably necessary for a controller to provide an online service,  product, or feature to any consumer. Existing law only applies this requirement  to any known child."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1581"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Virgil Thornton",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Virgil Thornton\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1581",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1581/text/HB1581",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1581",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

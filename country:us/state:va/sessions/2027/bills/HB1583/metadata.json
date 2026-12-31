@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1583",
+  "title": "Virginia Freedom of Information Act; proceedings for enforcement; petition for mandamus or injunction; violations and penalties; alleged willful and knowing violations; mitigating factors to be considered.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Freedom of Information Act; proceedings for  enforcement; petition for mandamus or injunction; violations and penalties;  alleged willful and knowing violations; mitigating factors to be considered.  Specifies that service of process shall not be required by a petitioner when a  petition for mandamus or injunction to enforce rights granted under the  Virginia Freedom of Information Act (FOIA) has been  filed, but that instead the clerk of court shall issue a summons to each party against whom the petition is brought and  cause it to be served on each such party along with  a copy of the petition. The bill also specifies that such  petition shall be heard within seven days of its filing, provided that the FOIA officer  designated by the public body, legal counsel for the public body, if it has  legal counsel, or the chief executive officer or chief administrative officer  for the public body has received a copy of the petition at least three working  days prior to filing. Current law requires that only the party against whom the  petition is brought receive such a copy at least three working days prior to  filing.  The bill also specifies that an  individual who is alleged to have committed a knowing and willful violation of FOIA in his individual capacity as an officer,  employee, or member of a public body shall also receive such a copy at least  three working days prior to filing and that  civil penalties may only be imposed on any such officer,  employee, or member for certain violations of FOIA.  The bill further requires a court, when determining whether  such officer, employee, or member has committed certain violations of FOIA willfully and knowingly, to consider certain  mitigating factors, including good faith reliance on (i) opinions of the  Attorney General; (ii) court cases substantially supporting such officer's,  employee's, or member's actions; or (iii) written opinions of the FOIA Council, as evidence that such officer, employee, or  member did not willfully and knowingly commit such violation. Current law  provides any such officer, employee, or member the  right to introduce at any proceeding regarding such willful and knowing  violation a copy of a relevant advisory opinion issued by the FOIA Council."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1583"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Marcus B. Simon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Marcus B. Simon\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1583",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1583/text/HB1583",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1583",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

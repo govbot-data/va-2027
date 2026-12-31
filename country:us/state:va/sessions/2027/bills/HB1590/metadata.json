@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1590",
+  "title": "Barrier crimes; waiver process established; regulations; work group; report.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Barrier crimes; waiver process established; regulations;  work group; report. Requires state government  entities that screen for barrier crimes that prohibit or limit employment, licensure, certification,  registration, or volunteer services to establish a process whereby  individuals may apply for a waiver to permit such individual to serve in a  position with a qualified entity, as defined in current law,  despite any barrier crime convictions. The bill requires such state government entities to create such waiver process  by regulation and establishes requirements for dissemination and transfer of  information related to such process and notification and handling of approval  or denial of applications. The bill specifies which  privacy provisions apply to application information and prohibits qualified  entities from discriminating against waiver recipients on the basis of their  barrier crime. The bill prohibits a business screening  service from disseminating information regarding an individual's barrier crime conviction for which a waiver was  issued unless it clearly indicates that a waiver was issued for such conviction  and which screening entity issued the waiver. These provisions of the bill have  a delayed effective date of July 1, 2028.  Finally, the bill directs the Department of  Professional and Occupational Regulation to convene a work group to review and make  recommendations on state barrier crime statutes and directs such work group to submit  a report on its findings and recommendations to the General Assembly by November  1, 2027."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1590"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Holly M. Seibold",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Holly M. Seibold\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1590",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1590/text/HB1590",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1590",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

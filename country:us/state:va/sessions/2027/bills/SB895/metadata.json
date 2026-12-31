@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB895",
+  "title": "Hospitals; financial assistance; payment plans.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Hospitals; financial assistance; payment  plans. Requires every hospital's financial assistance policy to contain  provisions for financial assistance for patients whose income is at or below 300 percent of the federal poverty level, regardless of insurance  status. Under the bill, financial assistance  policies shall be posted on the hospital's website  as well as in public areas of the hospital."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb895"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Favola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Favola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB895",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB895/text/SB895",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB895",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

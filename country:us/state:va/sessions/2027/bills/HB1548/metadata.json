@@ -36,6 +36,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Atoosa R. Reaser\"}",
       "organization_id": null
+    },
+    {
+      "name": "Rozia A. Henson, Jr.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Rozia A. Henson, Jr.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

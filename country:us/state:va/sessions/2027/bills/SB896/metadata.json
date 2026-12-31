@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB896",
+  "title": "Electric utilities; shared savings framework.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electric utilities; shared savings framework. Directs  the State Corporation Commission to initiate a proceeding to adopt regulations  to establish a shared savings framework for electric utilities, a minimum annual  goal of shared savings to be achieved under the shared savings framework, and  penalties for failing to meet such goal. The bill defines a 'a shared savings framework' as a financial  framework in which the utility earns a share of the economic savings achieved  through (i) reduced transmission and distribution charges, including where  charges are not raised because distribution and transmission infrastructure  have been deferred or avoided; (ii) reduced  wholesale energy costs and capacity charges; and  (iii) improved grid utilization by implementing non-wires solutions. The bill  requires the Commission to establish an initial utility share of net savings  within a range of 20 to 40 percent, subject to periodic review and adjustment  by the Commission.  Additionally, the bill requires the Commission to adopt  regulations that require an electric utility to (a) provide timely,  standardized, machine-readable aggregated system, customer, and anticipated  demand data to competitive service providers; (b) conduct, at least twice annually, competitively neutral procurements at a  scale sufficient to achieve Commission-established targets for measurable  reductions or avoided increases in total customer bill charges achieved through  non-wires solutions, including the deployment of  load management devices, energy storage, energy efficiency, load flexibility,  and other demand-side resources; (c) cooperate with PJM Interconnection, LLC, and take all actions within their control, including  tariff revisions and participation in stakeholder processes, to ensure greater  participation of distributed energy resources in PJM-administered markets; (d) negotiate, including on a bilateral basis or through  competitive solicitation, power purchase agreements with renewable or  zero-carbon energy resources that have terms of at least 15 years; and (e) develop and adopt electric grid utilization metrics  and annual reporting requirements for electric utilities to the Commission of  their performance against such metrics.  The bill requires the Commission to establish criteria for  determining whether each electric utility has sufficiently revised its tariff  and undertaken the procurement and implementation of non-wires solutions and  for evaluating whether an electric utility's proposed capital investment in  generation, transmission, and distribution infrastructure is avoidable by the  procurement and implementation of non-wires solutions.   The bill requires the Commission to establish criteria for  determining whether each electric utility has sufficiently revised its tariff  and undertaken the procurement and implementation of non-wires solutions and  for evaluating whether an electric utility's proposed capital investment in  generation, transmission, and distribution infrastructure is avoidable by the  procurement and implementation of non-wires solutions. The bill requires the  Commission to apply a downward adjustment to the  return-on-equity calculation for capital investments when an electric  utility does not comply with Commission regulations adopted pursuant to the  bill."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb896"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "VanValkenburg",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"VanValkenburg\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB896",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB896/text/SB896",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB896",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

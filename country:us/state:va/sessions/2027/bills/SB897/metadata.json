@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB897",
+  "title": "Prenatal substance use; report to the Department of Social Services; protocol for hospital discharge.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Prenatal substance use; report to the Department of Social  Services; protocol for hospital discharge. Revises the specified  circumstances for when a mandatory report is required to be made to the  Department of Social Services for an infant born affected by exposure to  parental use of a controlled substance. The bill also provides that the  findings of a toxicology report alone shall not solely be a reason to make such  report or to suspect or find that a child is abused or neglected and that a  finding or diagnosis that an infant is affected by exposure to parental use of  a controlled substance shall not constitute sufficient reason alone to remove  an infant from parental care. Current law provides that a pregnant woman's  prenatal use of a controlled substance or drug as prescribed by such woman's  health care provider for opioid addiction recovery shall not solely be a reason  to suspect that a child is abused or neglected, but the bill further specifies that this includes medications prescribed for  treatment of opioid or other substance use disorders or administered during the  parent's labor and delivery of the infant.  The bill also replaces the current requirement for a written  discharge plan for identified, substance-using postpartum women and their  infants with a requirement that licensed hospitals develop and implement a  protocol for a written Plan of Safe Care (POSC), as required by the federal  Child Abuse Prevention and Treatment Act. The bill requires  that such POSC be developed in coordination with the local community  services board or behavioral health authority or the patient's own  appropriately licensed treatment provider and prioritize the co-location of the  mother-infant dyad and access to evidence-based treatments."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb897"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Locke",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Locke\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB897",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB897/text/SB897",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB897",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

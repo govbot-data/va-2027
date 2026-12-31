@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1578",
+  "title": "Electrical transmission lines; local governing body approval; emergency.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Electrical transmission lines; local governing body  approval; emergency. Requires a public utility proposing to construct an electrical  transmission line of 138 kilovolts or more, or any associated facility of such  a line, to obtain, along with approval from the State Corporation Commission,  approval from the governing body of each county, city, or town in which any  portion of the proposed construction is located. The bill outlines specific  procedures for a public utility to follow in requesting such approval and  provides certain limitations to ensure timely review by a local governing body.  The bill also provides that a public utility can forego obtaining a certificate  of public convenience and public necessity for a transmission line of exactly  138 kilovolts from the Commission if the public utility obtains local governing  body approval as prescribed by the bill. The bill contains an emergency clause."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1578"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Thomas A. Garrett, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas A. Garrett, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1578",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1578/text/HB1578",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-29",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1578",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
