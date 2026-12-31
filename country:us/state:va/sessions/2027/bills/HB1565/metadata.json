@@ -70,8 +70,9 @@
   "_processing": {
     "text_extraction_unavailable": {
       "reason": "placeholder_only",
-      "checked_at": "2026-12-24T12:00:21.555764Z",
-      "from_logs_update": ""
+      "checked_at": "2026-12-31T12:47:50.205019Z",
+      "from_logs_update": "",
+      "from_content_update": "2026-12-31T12:46:55Z"
     },
     "content_latest_update": "2026-12-31T12:46:55Z"
   }

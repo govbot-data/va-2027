@@ -1,18 +1,88 @@
 [
   {
+    "bill_id": "HB1584",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1584/metadata.json"
+  },
+  {
+    "bill_id": "SB880",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB880/metadata.json"
+  },
+  {
+    "bill_id": "SB881",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB881/metadata.json"
+  },
+  {
+    "bill_id": "SB879",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB879/metadata.json"
+  },
+  {
+    "bill_id": "HB1586",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1586/metadata.json"
+  },
+  {
+    "bill_id": "SB896",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB896/metadata.json"
+  },
+  {
+    "bill_id": "HB1581",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1581/metadata.json"
+  },
+  {
     "bill_id": "HB1570",
     "reason": "placeholder_only",
     "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1570/metadata.json"
   },
   {
-    "bill_id": "SB891",
+    "bill_id": "HB1585",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB891/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1585/metadata.json"
   },
   {
-    "bill_id": "HB1573",
+    "bill_id": "HB1565",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1573/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1565/metadata.json"
+  },
+  {
+    "bill_id": "HB1590",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1590/metadata.json"
+  },
+  {
+    "bill_id": "HB1587",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1587/metadata.json"
+  },
+  {
+    "bill_id": "HB1578",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1578/metadata.json"
+  },
+  {
+    "bill_id": "HB1562",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1562/metadata.json"
+  },
+  {
+    "bill_id": "SB897",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB897/metadata.json"
+  },
+  {
+    "bill_id": "HB1563",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1563/metadata.json"
+  },
+  {
+    "bill_id": "HB1582",
+    "reason": "placeholder_only",
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1582/metadata.json"
   },
   {
     "bill_id": "HB1567",
@@ -20,68 +90,68 @@
     "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1567/metadata.json"
   },
   {
-    "bill_id": "SB894",
+    "bill_id": "SB878",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB894/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB878/metadata.json"
   },
   {
-    "bill_id": "HB1571",
+    "bill_id": "HB1588",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1571/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1588/metadata.json"
   },
   {
-    "bill_id": "SB892",
+    "bill_id": "HB1589",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB892/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1589/metadata.json"
   },
   {
-    "bill_id": "HB1576",
+    "bill_id": "HB1579",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1576/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1579/metadata.json"
   },
   {
-    "bill_id": "SJ299",
+    "bill_id": "HB1564",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SJ299/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1564/metadata.json"
   },
   {
-    "bill_id": "HB1569",
+    "bill_id": "HB1559",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1569/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1559/metadata.json"
   },
   {
-    "bill_id": "HB1574",
+    "bill_id": "SB895",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1574/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB895/metadata.json"
   },
   {
-    "bill_id": "HB1575",
+    "bill_id": "HB1560",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1575/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1560/metadata.json"
   },
   {
-    "bill_id": "SB890",
+    "bill_id": "HB1583",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB890/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1583/metadata.json"
   },
   {
-    "bill_id": "HB1568",
+    "bill_id": "HB1580",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1568/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1580/metadata.json"
   },
   {
-    "bill_id": "HB1572",
+    "bill_id": "SB882",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1572/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB882/metadata.json"
   },
   {
-    "bill_id": "HB1577",
+    "bill_id": "HB1566",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1577/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1566/metadata.json"
   },
   {
-    "bill_id": "SB893",
+    "bill_id": "HB1558",
     "reason": "placeholder_only",
-    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/SB893/metadata.json"
+    "metadata_file": "/home/runner/work/va-2027/va-2027/country:us/state:va/sessions/2027/bills/HB1558/metadata.json"
   }
 ]

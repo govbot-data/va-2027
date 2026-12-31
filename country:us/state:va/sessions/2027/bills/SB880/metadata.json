@@ -74,8 +74,9 @@
   "_processing": {
     "text_extraction_unavailable": {
       "reason": "placeholder_only",
-      "checked_at": "2026-12-16T00:50:01.425331Z",
-      "from_logs_update": ""
+      "checked_at": "2026-12-31T12:47:34.851827Z",
+      "from_logs_update": "",
+      "from_content_update": ""
     }
   }
 }
