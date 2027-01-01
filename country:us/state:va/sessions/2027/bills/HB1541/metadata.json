@@ -62,9 +62,11 @@
   "_processing": {
     "text_extraction_unavailable": {
       "reason": "placeholder_only",
-      "checked_at": "2026-12-19T10:23:52.301939Z",
-      "from_logs_update": ""
+      "checked_at": "2027-01-01T13:17:55.731011Z",
+      "from_logs_update": "",
+      "from_content_update": "2027-01-01T13:16:44Z"
     },
-    "content_latest_update": "2027-01-01T13:16:44Z"
+    "content_latest_update": "2027-01-01T13:16:44Z",
+    "substance_rebuild": "va/2027:2027-01-01-va-map-text"
   }
 }

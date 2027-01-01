@@ -74,6 +74,7 @@
       "from_logs_update": "",
       "from_content_update": "2026-12-31T12:46:55Z"
     },
-    "content_latest_update": "2026-12-31T12:46:55Z"
+    "content_latest_update": "2026-12-31T12:46:55Z",
+    "substance_rebuild": "va/2027:2027-01-01-va-map-text"
   }
 }
