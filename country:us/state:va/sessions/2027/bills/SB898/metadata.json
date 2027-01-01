@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB898",
+  "title": "Automatic license plate recognition systems; warrant required; exceptions.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Automatic license plate recognition systems; warrant  required; exceptions. Prohibits the use of automatic license plate  recognition systems by law-enforcement agencies without first obtaining a search  warrant. The bill permits warrantless use of such a system if (i) exigent  circumstances exist that present an imminent threat of death or serious bodily  injury; (ii) a search is performed as part of an active investigation related  to a missing or endangered person who is reasonably believed to be in immediate  danger; or (iii) for any other reason as authorized by law. The bill requires  documentation of the facts supporting the use of an exception, the identity of  the approving supervisor, the scope of the search, and any subsequent judicial  review required by law."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb898"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB898",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB898/text/SB898",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-31",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB898",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

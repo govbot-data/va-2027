@@ -1,7 +1,7 @@
 {
   "legislative_session": "2027",
   "identifier": "HB1553",
-  "title": "Workplace violence policy required for certain employers; civil penalty.",
+  "title": "Workplace violence; policy required for certain employers, civil penalty, delayed effective date.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -64,6 +64,7 @@
       "reason": "placeholder_only",
       "checked_at": "2026-12-22T12:12:25.919691Z",
       "from_logs_update": ""
-    }
+    },
+    "content_latest_update": "2027-01-01T13:16:43Z"
   }
 }

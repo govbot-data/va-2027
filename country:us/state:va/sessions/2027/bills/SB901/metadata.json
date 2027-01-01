@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB901",
+  "title": "Vehicle collisions; terminology.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Vehicle collisions; terminology. Replaces the term  'accident' with 'crash' when referring to motor vehicle  collisions. The bill directs the Virginia Code  Commission to conduct a comprehensive review of the  Code of Virginia to identify any references to 'accident' or similar  terms used to describe transportation-related collisions remaining in the Code  of Virginia and identify if legislation is needed to ensure consistent  terminology. The bill directs state agencies to update all forms, publications,  reports, educational materials, and other public-facing documents to use  'crash' rather than 'accident' when referring to vehicle  collisions."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb901"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB901",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB901/text/SB901",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-31",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB901",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

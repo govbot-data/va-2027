@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1591",
+  "title": "Special license plates; FIGHT TERRORISM; fees.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Special license plates; FIGHT TERRORISM; fees. Changes  the existing FIGHT TERRORISM special license plate to a revenue-sharing license  plate, the relevant funds from which will be paid annually to the Pentagon  Memorial Fund and used to support the maintenance and operations of the  National 9/11 Pentagon Memorial in Arlington. The bill also provides that  existing FIGHT TERRORISM special license plates issued prior to the effective  date of the bill will remain valid until their  expiration and shall be renewed if the proper fee is paid."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1591"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Gretchen M. Bulova",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gretchen M. Bulova\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1591",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1591/text/HB1591",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-30",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1591",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

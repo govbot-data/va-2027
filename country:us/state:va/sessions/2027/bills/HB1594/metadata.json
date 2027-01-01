@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "HB1594",
+  "title": "Problem Gambling Treatment and Support Advisory Committee; membership.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Problem Gambling Treatment and Support Advisory Committee;  membership. Adds two additional members to the Problem Gambling Treatment  and Support Advisory Committee: (i) an individual selected by the Virginia Council  on Problem Gambling who is in long-term recovery from problem gambling or a  family member of such individual and (ii) a representative from the Virginia  Partnership for Gaming and Health who is experienced in treatment and recovery  services."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-hb1594"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Sonia Vasquez Luna",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Sonia Vasquez Luna\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "HB1594",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/HB1594/text/HB1594",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-31",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/HB1594",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}

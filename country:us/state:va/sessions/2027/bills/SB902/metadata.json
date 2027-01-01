@@ -1,0 +1,63 @@
+{
+  "legislative_session": "2027",
+  "identifier": "SB902",
+  "title": "Virginia Consumer Protection Act; third-party restaurant reservation platforms; agreements with restaurants required; civil penalty.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "SUMMARY AS INTRODUCED",
+      "abstract": "Virginia Consumer Protection Act;  third-party restaurant reservation platforms; agreements with  restaurants required; civil penalty. Prohibits a  third-party restaurant reservation platform, as defined in the bill, from  offering or arranging reservations for on-premises service at a restaurant  without first obtaining a written agreement with the restaurant expressly  authorizing the third-party restaurant reservation  platform to offer or arrange reservations for the  restaurant. The bill provides that a violation of such agreement requirement is  a prohibited practice under the Virginia Consumer Protection Act."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-va-2027-sb902"
+    }
+  ],
+  "actions": [],
+  "sponsorships": [
+    {
+      "name": "Jones",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jones\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "SB902",
+      "links": [
+        {
+          "url": "https://lis.virginia.gov/bill-details/20271/SB902/text/SB902",
+          "media_type": "text/html"
+        }
+      ],
+      "date": "2026-12-31",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://lis.virginia.gov/bill-details/20271/SB902",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:va/government",
+    "name": "Virginia",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:va"
+  },
+  "_processing": {}
+}
